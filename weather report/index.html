@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">🌍 Weather Dashboard</h1>
+
+        <div class="search-box">
+            <input type="text" id="locationInput" placeholder="Enter city name..." />
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="weather-card">
+
+            <div class="section location-section">
+                <h2>📍 Location</h2>
+                <p id="city">--</p>
+                <p id="country">--</p>
+                <p id="localTime">--</p>
+            </div>
+
+            <div class="section temp-section">
+                <h2>🌡 Temperature</h2>
+                <p id="tempC">-- °C</p>
+                <p id="tempF">-- °F</p>
+                <p id="condition">--</p>
+            </div>
+
+            <div class="section extra-section">
+                <h2>💨 Extra Details</h2>
+                <p id="humidity">Humidity: --</p>
+                <p id="wind">Wind: --</p>
+                <p id="aqi">Air Quality: --</p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="java.js"></script>
+</body>
+</html>
